@@ -22,6 +22,12 @@ websockets>=14.0
 # Config
 python-dotenv>=1.0.1
 
+# Polymarket CLOB client (for live trading)
+py_clob_client>=0.0.1
+
+# Kalshi API auth (RSA-PSS signing)
+cryptography>=44.0.0
+
 # Data (optional for Phase 1)
 # pandas>=2.2.0
 # numpy>=2.2.0
